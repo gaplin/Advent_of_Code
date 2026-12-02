@@ -1,6 +1,6 @@
-# Advent of Code 2025
+# Advent of Code 2026
 1. ✅✅
-2. 
+2. ✅✅
 3. 
 4. 
 5. 
